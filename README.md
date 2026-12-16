@@ -1,16 +1,27 @@
-# spend_wise
+## Important Note – Flutter Version Compatibility
 
-A new Flutter project.
+This project was developed using an older version of Flutter. Therefore, the following import is used throughout the project:
 
-## Getting Started
+```
+import 'package:flutter/material.dart';
+```
 
-This project is a starting point for a Flutter application.
+If you are using a newer version of Flutter, this import may appear with a strike-through line, indicating that it is deprecated.
 
-A few resources to get you started if this is your first Flutter project:
+If you see this warning, replace the old import with the new import shown below:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+```
+import 'package:material_ui/material_ui.dart';
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Make sure to update the import in all applicable Dart files throughout the project. Mixing old and new Material imports may cause errors while running the application.
+
+New Flutter projects already include the `material_ui` package by default. If the package is missing from your `pubspec.yaml` file, run:
+
+```
+flutter pub add material_ui
+```
+
+**Note:** If you are using an older version of Flutter and the original import works without any warnings, you do not need to make these changes.
+
+All other application code remains the same for this project's Material imports.
